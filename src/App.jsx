@@ -14,6 +14,7 @@ function App() {
     setExcelFile(e.target.files[0]);
   };
 
+
   // Obtener fecha actual en español
   const getCurrentDate = () => {
     const date = new Date();
@@ -105,7 +106,7 @@ function App() {
     <div className="min-h-screen bg-gray-100 flex items-center justify-center p-6">
       <div className="bg-white p-8 rounded-xl shadow-lg w-full max-w-md">
         <h1 className="text-2xl font-bold text-gray-800 mb-6 text-center">
-          Generador de Cartas 📄
+          Generador de Autorizaciones 📄
         </h1>
 
         <div className="space-y-4">
